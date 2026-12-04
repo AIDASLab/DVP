@@ -1,10 +1,10 @@
 # Project page
 
-The project page is [`index.html`](index.html). It needs no build step or Node
-packages. This directory also contains the workflow and profile-format guides.
+The project page is published at <https://aidaslab.github.io/DVP/>. Its source is
+[`index.html`](index.html), which needs no build step or Node packages. This
+directory also contains the workflow and profile-format guides.
 
-The hosted page is coming soon. Relative asset paths let it run under the
-GitHub Pages `/DVP/` path.
+Relative asset paths let it run under the GitHub Pages `/DVP/` path.
 
 ## Local preview
 

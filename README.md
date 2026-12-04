@@ -7,6 +7,7 @@ and contexts.
 Use the provided profiles or build your own from prepared text. You can choose
 the models, catalogs, and processing settings.
 
+[Project page](https://aidaslab.github.io/DVP/) ·
 [NeurIPS 2026 page](https://neurips.cc/virtual/2026/loc/sydney/poster/154170) ·
 [Hugging Face profiles](https://huggingface.co/datasets/snu-aidas/DVP)
 
@@ -17,8 +18,8 @@ profile construction. Training and steering code are coming soon.
 
 ## Project page
 
-The [project page](docs/index.html) introduces the paper and its findings.
-The hosted page is coming soon. See the [site guide](docs/README.md) to preview it locally.
+The [project page](https://aidaslab.github.io/DVP/) introduces the paper and its findings.
+Its source lives in [`docs/`](docs); see the [site guide](docs/README.md) to preview it locally.
 
 ## What is included
 
