@@ -149,6 +149,10 @@ def resolve_outputs(input_path: Path, output_root: Path, base_inputs: List[Path]
     # Find a base ancestor among provided input roots to compute a relative path
     chosen_base = None
     for base in base_inputs:
+        if base == input_path:
+            # A file given directly has no layout to mirror; relative_to would
+            # return ".", which collapses the output path to <output_root>.csv.
+            continue
         try:
             rel = input_path.relative_to(base)
             chosen_base = base
