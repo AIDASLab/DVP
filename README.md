@@ -8,6 +8,7 @@ Use the provided profiles or build your own from prepared text. You can choose
 the models, catalogs, and processing settings.
 
 [Project page](https://aidaslab.github.io/DVP/) ·
+[Paper (arXiv)](https://arxiv.org/abs/2612.26341) ·
 [NeurIPS 2026 page](https://neurips.cc/virtual/2026/loc/sydney/poster/154170) ·
 [Hugging Face profiles](https://huggingface.co/datasets/snu-aidas/DVP)
 
